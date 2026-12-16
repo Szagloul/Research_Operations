@@ -1,3 +1,12 @@
+"""
+Multi-Stage Sugar Processing & Yield LP (Problem 2-73)
+
+Models weekly production of brown sugar, molasses, white sugar, and powdered
+sugar for Hawaii Sugar Company starting from 4,000 tons of sugarcane syrup,
+accounting for sequential conversion yields, minimum weekly sugar deliveries,
+and per-ton profits.
+"""
+
 import numpy as np
 from scipy.optimize import linprog
 
