@@ -1,3 +1,11 @@
+"""
+Multi-Period Investment & Cash-Flow Reinvestment LP (Problem 2-41)
+
+Models optimal allocation of $10,000 across four investment projects and a
+6.5% annual bank account with year-over-year reinvestment of available funds.
+"""
+
+
 import numpy as np
 from scipy.optimize import linprog
   #  x1 x2 x3 x4 y1 y2 y3 y4 y5
