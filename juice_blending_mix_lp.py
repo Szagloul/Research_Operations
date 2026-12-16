@@ -1,3 +1,11 @@
+"""
+Juice Blending & Production Mix LP (Problem 2-67)
+
+Models optimal production of 1-lb canned juice drinks (A, B, and C) from
+strawberries, grapes, and apples subject to daily fruit supply limits, juice
+conversion yields, blending ratios, fruit costs, and per-can selling prices.
+"""
+
 import numpy as np
 from scipy.optimize import linprog
 
