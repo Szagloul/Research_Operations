@@ -1,3 +1,11 @@
+"""
+Multi-Period Production & Inventory Scheduling LP (Problem 2-52)
+
+Models monthly production and inventory carryover for Products A and B over
+June, July, and August to satisfy demand at minimum production and holding cost
+subject to monthly production hour limits.
+"""
+
 import numpy as np
 from scipy.optimize import linprog
 
