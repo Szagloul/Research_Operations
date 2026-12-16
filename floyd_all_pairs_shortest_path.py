@@ -1,3 +1,11 @@
+"""
+All-Pairs Shortest Paths via Floyd's Algorithm (Problem 6-22)
+
+Computes shortest routes and distances across a 7-node network (in miles)
+with unidirectional arcs (7, 6) and (6, 4), evaluating shortest paths for
+node pairs (1 -> 7), (7 -> 1), and (6 -> 7).
+"""
+
 import networkx as nx
 
 G = nx.DiGraph()
