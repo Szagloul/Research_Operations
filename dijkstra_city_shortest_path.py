@@ -1,3 +1,11 @@
+"""
+Shortest-Path Network Routing via Dijkstra's Algorithm (Problem 6-18)
+
+Finds shortest routes and minimum mileages across an 8-city directed network
+for multiple city pairs—(1, 8), (1, 6), (4, 8), and (2, 6)—using Dijkstra's
+shortest-path algorithm.
+"""
+
 import networkx as nx
 
 G = nx.Graph()
