@@ -1,3 +1,11 @@
+"""
+Oil Pipeline Network Transshipment Model (Problem 5-43)
+
+Models minimum-cost flow of oil (in gallons) across a directed pipeline
+network of pumping and receiving stations with node supplies/demands,
+flow-conservation constraints, and costs proportional to pipeline distances.
+"""
+
 import numpy as np
 from scipy.optimize import linprog
 
